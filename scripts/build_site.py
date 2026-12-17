@@ -442,7 +442,7 @@ def page_about():
 <h2 class="group-title">📐 정의값으로 계산하는 변환</h2><p class="lead">1평 = 400/121㎡(약 3.3058㎡), 1㎡ = 10.7639ft², 1인치 = 2.54cm, 1파운드 = 0.45359237kg, 1마일 = 1.609344km, 1미국 갤런 = 3.785411784L, 섭씨↔화씨 = ℃×9/5+32. 이 값들은 정의로 정해진 것이라 결과가 정확합니다.</p>
 <h2 class="group-title">👟 근삿값으로 정리하는 사이즈 변환</h2><p class="lead">신발 사이즈는 한국 발 길이(mm)를 기준으로 남성 US = (mm−180)÷10, 여성 US = 남성 US+1.5, UK = 남성 US−1로 계산하고 EU는 나이키 사이즈표 값을 따랐습니다. 반지는 호수 = 손가락 둘레(mm)−40, 미국 사이즈 = (둘레−36.5)÷2.55로 계산했습니다. 브랜드·모델·발볼에 따라 반 사이즈 정도 차이가 날 수 있으므로 구매 전 해당 브랜드의 공식 사이즈표를 확인하세요. 아기·어린이 신발의 월령·나이는 평균적인 안내입니다.</p>
 <h2 class="group-title">🏢 아파트 평형</h2><p class="lead">‘○○평형’은 보통 공급면적(전용+주거공용) 기준이며 전용률(전용면적÷공급면적)은 단지에 따라 대략 70~85%입니다. 이 사이트의 환산은 대략적인 안내이며 정확한 면적은 분양 공고·건축물대장으로 확인하세요.</p>
-<h2 class="group-title">📬 문의·정정</h2><p class="lead">오류 제보는 <a href="mailto:ingmaster83@gmail.com">ingmaster83@gmail.com</a> 으로 보내 주세요.</p>
+<h2 class="group-title">📬 문의·정정</h2><p class="lead">오류 제보는 <a href="mailto:wooahouse02@gmail.com">wooahouse02@gmail.com</a> 으로 보내 주세요.</p>
 """
     write("/about/", layout("/about/", "변환 기준 — 정의값과 근삿값", "우아단위가 사용하는 단위 변환 정의값과 신발·반지 사이즈 근사 기준을 공개합니다.", body, None, [("홈", "/"), ("변환 기준", "/about/")]), "0.5")
 
@@ -452,7 +452,7 @@ def page_privacy():
 <p class="lead">우아단위(wooaunit.wooahouse.com, 이하 “서비스”)는 회원가입·로그인을 요구하지 않으며 이용자의 개인정보를 직접 수집하지 않습니다. 변환기에 입력한 값은 브라우저 안에서만 처리됩니다.</p>
 <h3>자동 수집 정보</h3><p class="lead">서비스 개선을 위해 Google Analytics로 방문자 수·페이지뷰 등 익명 통계를 수집하며, Google AdSense와 쿠팡 파트너스는 맞춤 광고를 위해 쿠키를 사용할 수 있습니다. 쿠키는 브라우저 설정에서 비활성화할 수 있습니다. (<a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>, <a href="https://policies.google.com/technologies/ads">Google 광고 정책</a>)</p>
 <h3>쿠팡 파트너스</h3><p class="lead">일부 페이지에는 쿠팡 파트너스 활동의 일환으로 광고가 포함되어 있으며 이에 따른 수수료를 제공받을 수 있습니다.</p>
-<h3>문의</h3><p class="lead"><a href="mailto:ingmaster83@gmail.com">ingmaster83@gmail.com</a></p>
+<h3>문의</h3><p class="lead"><a href="mailto:wooahouse02@gmail.com">wooahouse02@gmail.com</a></p>
 <p class="note">최종 수정일: 2026년 10월 21일</p>
 """
     write("/privacy/", layout("/privacy/", "개인정보처리방침", "우아단위 개인정보처리방침", body, None, [("홈", "/"), ("개인정보처리방침", "/privacy/")]), sitemap=False)
